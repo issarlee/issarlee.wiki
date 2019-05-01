@@ -1,6 +1,6 @@
 课题组信息汇总
 
-- 3003042课题立项通知书-夏秋荣
+- 立项通知书http://iknow.xiaozhistar.com/doc/3003042-E0COTefQjW
 - 开题报告
 - 评审意见
 - 子课题申请书
